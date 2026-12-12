@@ -1,6 +1,6 @@
 class Solution:
     def containsDuplicate(self, nums: list[int]) -> bool:
-        n=len(nums)
+        # n=len(nums)
 
         return len(set(nums)) < len(nums)# as we know sets accepts only unique elemts so ...
         #so if wee add aalll elemnts in set then only unique eleemts added and duplicates got removed then 
