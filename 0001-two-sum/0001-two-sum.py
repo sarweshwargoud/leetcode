@@ -5,10 +5,10 @@ class Solution:
 
         for i, num in enumerate(nums):
 
-            complement = target - num
+            diff = target - num
           
-            if complement in hashmap:
-                return [hashmap[complement], i]
+            if diff in hashmap:
+                return [hashmap[diff], i]
                 #store the value as key and indedx aas value in hashmap to search easily bcz hashmap checks key not value
 
             hashmap[num] = i
