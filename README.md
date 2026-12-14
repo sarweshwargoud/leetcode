@@ -15,6 +15,7 @@ A collection of LeetCode questions .
 | [0048-rotate-image](https://github.com/sarweshwargoud/leetcode/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/sarweshwargoud/leetcode/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/sarweshwargoud/leetcode/tree/master/0066-plus-one) |
+| [0088-merge-sorted-array](https://github.com/sarweshwargoud/leetcode/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/sarweshwargoud/leetcode/tree/master/0118-pascals-triangle) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sarweshwargoud/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/sarweshwargoud/leetcode/tree/master/0169-majority-element) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions .
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/sarweshwargoud/leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/sarweshwargoud/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sarweshwargoud/leetcode/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/sarweshwargoud/leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -164,6 +166,7 @@ A collection of LeetCode questions .
 | [0005-longest-palindromic-substring](https://github.com/sarweshwargoud/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/sarweshwargoud/leetcode/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/sarweshwargoud/leetcode/tree/master/0027-remove-element) |
+| [0088-merge-sorted-array](https://github.com/sarweshwargoud/leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/sarweshwargoud/leetcode/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/sarweshwargoud/leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/sarweshwargoud/leetcode/tree/master/0283-move-zeroes) |
