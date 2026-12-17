@@ -23,6 +23,7 @@ A collection of LeetCode questions .
 | [0217-contains-duplicate](https://github.com/sarweshwargoud/leetcode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/sarweshwargoud/leetcode/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/sarweshwargoud/leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0485-max-consecutive-ones](https://github.com/sarweshwargoud/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/sarweshwargoud/leetcode/tree/master/0704-binary-search) |
 | [0877-stone-game](https://github.com/sarweshwargoud/leetcode/tree/master/0877-stone-game) |
 | [1202-smallest-string-with-swaps](https://github.com/sarweshwargoud/leetcode/tree/master/1202-smallest-string-with-swaps) |
