@@ -10,6 +10,7 @@ A collection of LeetCode questions .
 | [0004-median-of-two-sorted-arrays](https://github.com/sarweshwargoud/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/sarweshwargoud/leetcode/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/sarweshwargoud/leetcode/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/sarweshwargoud/leetcode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/sarweshwargoud/leetcode/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sarweshwargoud/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0048-rotate-image](https://github.com/sarweshwargoud/leetcode/tree/master/0048-rotate-image) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions .
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/sarweshwargoud/leetcode/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/sarweshwargoud/leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/sarweshwargoud/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sarweshwargoud/leetcode/tree/master/0217-contains-duplicate) |
@@ -166,6 +168,7 @@ A collection of LeetCode questions .
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/sarweshwargoud/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/sarweshwargoud/leetcode/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/sarweshwargoud/leetcode/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/sarweshwargoud/leetcode/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/sarweshwargoud/leetcode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/sarweshwargoud/leetcode/tree/master/0125-valid-palindrome) |
