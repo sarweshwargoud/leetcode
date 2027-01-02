@@ -127,6 +127,7 @@ A collection of LeetCode questions .
 | [0771-jewels-and-stones](https://github.com/sarweshwargoud/leetcode/tree/master/0771-jewels-and-stones) |
 | [1202-smallest-string-with-swaps](https://github.com/sarweshwargoud/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1386-cinema-seat-allocation](https://github.com/sarweshwargoud/leetcode/tree/master/1386-cinema-seat-allocation) |
+| [1796-second-largest-digit-in-a-string](https://github.com/sarweshwargoud/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/sarweshwargoud/leetcode/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/sarweshwargoud/leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sarweshwargoud/leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -203,6 +204,7 @@ A collection of LeetCode questions .
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/sarweshwargoud/leetcode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1202-smallest-string-with-swaps](https://github.com/sarweshwargoud/leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1668-maximum-repeating-substring](https://github.com/sarweshwargoud/leetcode/tree/master/1668-maximum-repeating-substring) |
+| [1796-second-largest-digit-in-a-string](https://github.com/sarweshwargoud/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1927-sum-game](https://github.com/sarweshwargoud/leetcode/tree/master/1927-sum-game) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/sarweshwargoud/leetcode/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/sarweshwargoud/leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
