@@ -146,6 +146,7 @@ A collection of LeetCode questions .
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sarweshwargoud/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0069-sqrtx](https://github.com/sarweshwargoud/leetcode/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sarweshwargoud/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/sarweshwargoud/leetcode/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/sarweshwargoud/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/sarweshwargoud/leetcode/tree/master/0704-binary-search) |
 | [1201-ugly-number-iii](https://github.com/sarweshwargoud/leetcode/tree/master/1201-ugly-number-iii) |
@@ -407,4 +408,8 @@ A collection of LeetCode questions .
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/sarweshwargoud/leetcode/tree/master/1201-ugly-number-iii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sarweshwargoud/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
